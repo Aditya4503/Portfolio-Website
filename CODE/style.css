@@ -1,0 +1,95 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #FFFFFF;
+    background: url('HomeBg.png') no-repeat center top;
+    background-size: cover;
+    background-attachment: scroll; /* ensures it scrolls */
+    scroll-behavior: smooth;
+    position: relative;
+}
+
+.glass-navbar {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;              /* centers with left/right insets */
+    width: min(1300px, 90%);     /* never wider than 1200px, otherwise 90% */
+    max-width: 1300px;
+    padding: 12px 30px;
+    border-radius: 20px;
+    z-index: 999;
+
+    background: linear-gradient(135deg, rgba(255,255,255,0.25), rgba(255,255,255,0.05));
+    backdrop-filter: blur(15px) saturate(180%);
+    -webkit-backdrop-filter: blur(15px) saturate(180%);
+
+    border: 1px solid rgba(255,255,255,0.22);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18), inset 0 1px 1px rgba(255,255,255,0.35);
+    transition: all 0.25s ease;
+    box-sizing: border-box;     /* include padding in width */
+}
+
+
+.glass-navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+}
+
+.glass-navbar li {
+    margin: 0 10px;
+}
+
+.glass-navbar a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.glass-navbar a:hover,
+
+.glass-navbar a.active {
+    color: #00FF00; /* glowing green for active/hover */
+}
+
+.about {
+    display: flex;
+    flex-direction: row; /* Arrange elements side by side */
+    align-items: center; /* Vertically center them */
+    justify-content: center; /* Adjust horizontal spacing */
+    margin-top: 90px;
+    gap: 100px; /* Optional: space between h6 and h1 */
+}
+
+.about h6 {
+    font-family: 'League Spartan', monospace;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 1.1;
+    color: #ffffff;
+    margin: 0;
+    padding-right: 5%; /* keep only this */
+}
+
+.about h1 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 1.1;
+    color: #ffffff;
+    margin: 0;
+    padding-left: 5%; /* keep only this */
+    display: flex;
+    flex-direction: column; /* Stack text vertically */
+}
+
+/* Optional: Responsive scaling */
+@media (max-width: 768px) {
+    .about h1 {
+        font-size: 60px;
+    }
+}
